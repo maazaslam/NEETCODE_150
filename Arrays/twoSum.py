@@ -1,4 +1,4 @@
-from typing import List, int
+from typing import List
 
 class Solution:
     def twoSum(self, nums, target):
